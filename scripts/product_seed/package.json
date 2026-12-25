@@ -1,0 +1,18 @@
+{
+  "name": "new-ecommerce-app-product-seed",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "seed:products": "node seed_products.mjs"
+  },
+  "dependencies": {
+    "firebase-admin": "^14.7.0"
+  },
+  "overrides": {
+    "@firebase/database-types": "1.0.22",
+    "@firebase/util": "1.15.3"
+  }
+}

@@ -1,0 +1,62 @@
+name: new_ecommerce_app
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  get: ^4.7.3
+  iconsax: ^0.0.8
+  firebase_auth: ^7.2.0
+  cloud_firestore: ^7.3.0
+  firebase_storage: ^14.2.0
+  image_picker: ^1.2.4
+  csv: ^8.1.0
+  web: ^1.1.2
+  cached_network_image: ^3.4.1
+  rxdart: ^0.28.0
+  path_provider: ^2.1.7
+  share_plus: ^13.3.1
+  responsive_grid_list: ^1.4.1
+  shared_preferences: ^2.5.6
+  smooth_page_indicator: ^3.0.0
+  lottie: ^3.8.2
+  google_fonts: 8.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+  assets:
+    - assets/animations/
+    - assets/images/
+    - assets/images/auth_images/
+    - assets/images/customer_app/
+    - assets/images/customer_app/bundles/
+    - assets/images/customer_app/health_concerns/
+    - assets/images/customer_app/products/
+    - assets/images/customer_app/products/essential_oils/
+    - assets/images/customer_app/products/main_products/
+    - assets/images/onboarding/
+
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700

@@ -4,12 +4,11 @@ A Flutter e-commerce solution with a customer mobile app and an admin panel, pow
 
 ## 📱 Mobile App Demo
 
-(https://github.com/user-attachments/assets/b63f4ea4-3f99-4d20-990b-9e99744f7233)
+https://github.com/user-attachments/assets/a9537e8b-1e59-4dca-92fe-d78f25315d91
 
 ## 🖥️ Admin Panel Demo
 
-https://github.com/user-attachments/assets/a9537e8b-1e59-4dca-92fe-d78f25315d91
-
+https://github.com/user-attachments/assets/b63f4ea4-3f99-4d20-990b-9e99744f7233
 
 ## 📸 Screenshots
 

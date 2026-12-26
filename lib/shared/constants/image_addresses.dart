@@ -6,9 +6,7 @@ const xOnBoardingImage3 = "assets/images/onboarding/onboarding3.png";
 //AUTHENTICATION IMAGES
 const xWelcomeImage = "assets/images/auth_images/welcome-screen.png";
 
-//DASHBOARD IMAGES
-
-//1  BUNDLE-IMAGES
+// BUNDLE IMAGES
 const bundle2 = "assets/images/customer_app/bundles/bundle-2.png";
 const bundle3 = "assets/images/customer_app/bundles/bundle-3.png";
 const bundle4 = "assets/images/customer_app/bundles/bundle-4.png";
@@ -63,11 +61,5 @@ const healthConcern5 =
     "assets/images/customer_app/health_concerns/health-concern5.png";
 const healthConcern6 =
     "assets/images/customer_app/health_concerns/health-concern6.png";
-const healthConcern7 =
-    "assets/images/customer_app/health_concerns/health-concern7.png";
-const healthConcern8 =
-    "assets/images/customer_app/health_concerns/health-concern8.png";
-const healthConcern9 =
-    "assets/images/customer_app/health_concerns/health-concern9.png";
 
 const depressionPic = "assets/images/customer_app/dep.png";

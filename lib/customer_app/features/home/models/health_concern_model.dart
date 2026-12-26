@@ -13,38 +13,34 @@ class HealthConcernModel {
 
   static const List<HealthConcernModel> list = [
     HealthConcernModel(
-        name: "Knee Pain",
-        image: healthConcern1,
-        categoryName: "Joints & Muscles"),
+      name: "Knee Pain",
+      image: healthConcern1,
+      categoryName: "Joints & Muscles",
+    ),
     HealthConcernModel(
-        name: "Cervical Pain",
-        image: healthConcern2,
-        categoryName: "Joints & Muscles"),
+      name: "Cervical Pain",
+      image: healthConcern2,
+      categoryName: "Joints & Muscles",
+    ),
     HealthConcernModel(
-        name: "Headache", image: healthConcern3, categoryName: "Headache"),
+      name: "Headache",
+      image: healthConcern3,
+      categoryName: "Headache",
+    ),
     HealthConcernModel(
-        name: "Sciatica Pain",
-        image: healthConcern4,
-        categoryName: "Sciatica"),
+      name: "Diabetic Neuropathy",
+      image: healthConcern4,
+      categoryName: "Neuropathy",
+    ),
     HealthConcernModel(
-        name: "Diabetic Neuropathy",
-        image: healthConcern5,
-        categoryName: "Neuropathy"),
+      name: "Muscular Pain",
+      image: healthConcern5,
+      categoryName: "Joints & Muscles",
+    ),
     HealthConcernModel(
-        name: "Muscular Pain",
-        image: healthConcern6,
-        categoryName: "Joints & Muscles"),
-    HealthConcernModel(
-        name: "Psoriasis",
-        image: healthConcern7,
-        categoryName: "Skin Care"),
-    HealthConcernModel(
-        name: "Depression",
-        image: healthConcern8,
-        categoryName: "Depression & Anxiety"),
-    HealthConcernModel(
-        name: "Piles",
-        image: healthConcern9,
-        categoryName: "Stomach & Piles"),
+      name: "Depression",
+      image: healthConcern6,
+      categoryName: "Depression & Anxiety",
+    ),
   ];
 }

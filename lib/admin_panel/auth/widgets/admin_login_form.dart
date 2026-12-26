@@ -82,14 +82,17 @@ class _AdminLoginFormState extends State<AdminLoginForm> {
               Text(error, style: TextStyle(color: theme.colorScheme.error)),
             if (info != null) Text(info),
             const SizedBox(height: 12),
-            FilledButton(
-              onPressed: busy ? null : _submit,
-              child: busy
-                  ? const SizedBox.square(
-                dimension: 18,
-                child: CircularProgressIndicator(strokeWidth: 2),
-              )
-                  : const Text('Sign in'),
+            SizedBox(
+              height: 45,
+              child: FilledButton(
+                onPressed: busy ? null : _submit,
+                child: busy
+                    ? const SizedBox.square(
+                  dimension: 18,
+                  child: CircularProgressIndicator(strokeWidth: 2),
+                )
+                    : const Text('Sign in'),
+              ),
             ),
           ],
         ),

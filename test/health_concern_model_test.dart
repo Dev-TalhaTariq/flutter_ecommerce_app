@@ -9,4 +9,14 @@ void main() {
       expect(concern.categoryName.trim(), isNotEmpty, reason: concern.name);
     }
   });
+
+  test('excludes piles, psoriasis, and sciatica pain concerns', () {
+    final concernNames = HealthConcernModel.list
+        .map((concern) => concern.name)
+        .toSet();
+
+    expect(concernNames, isNot(contains('Piles')));
+    expect(concernNames, isNot(contains('Psoriasis')));
+    expect(concernNames, isNot(contains('Sciatica Pain')));
+  });
 }

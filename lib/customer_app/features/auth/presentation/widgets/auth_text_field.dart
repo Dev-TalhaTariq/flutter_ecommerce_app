@@ -65,7 +65,7 @@ class _AuthTextFieldState extends State<AuthTextField> {
           validator: widget.validator,
           onChanged: widget.onChanged,
           onFieldSubmitted: widget.onSubmitted,
-          autovalidateMode: AutovalidateMode.onUserInteraction,
+          autovalidateMode: AutovalidateMode.onUnfocus,
           decoration: InputDecoration(
             hintText: widget.hint,
             prefixIcon: Icon(widget.icon, size: 20),
